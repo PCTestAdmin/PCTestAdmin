@@ -13,7 +13,7 @@
 I build practical software for complex technical problems, with a focus on binary analysis, desktop applications and reproducible testing.  
 My main project is **ECU Studio AI**, a free and open-source ECU and TCU calibration workbench.
 
-[**🚀 Featured: ECU Studio AI**](https://github.com/PCTestAdmin/ECU-Studio-AI) · [**⬇ Stable release**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/latest) · [**🧪 Pre-release**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0-rc1) · [**📁 Repositories**](https://github.com/PCTestAdmin?tab=repositories)
+[**🚀 Featured: ECU Studio AI**](https://github.com/PCTestAdmin/ECU-Studio-AI) · [**⬇ Stable release**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/latest) · [**🧪 Pre-release**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0-rc2) · [**📁 Repositories**](https://github.com/PCTestAdmin?tab=repositories)
 
 </div>
 
@@ -46,25 +46,26 @@ My main project is **ECU Studio AI**, a free and open-source ECU and TCU calibra
 > **Engineering note:** Recognition evidence is not a guarantee of correctness. Checksum coverage is ECU-dependent, and the workbench does not certify a file as flash-ready.
 
 
-### 🔬 Currently in development
+### 🔬 Current releases
 
 | Release track | Status |
 |:---|:---|
 | [**v1.20.1**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.20.1) | Published stable release |
-| [**v1.21.0-rc1**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0-rc1) | Published release candidate |
-| [**NextGen recognition**](https://github.com/PCTestAdmin/ECU-Studio-AI/pull/30) | Experimental development — not released |
+| [**v1.21.0-rc2**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0-rc2) | Published experimental pre-release (current release candidate, not “Latest”) |
+| [**v1.21.0-rc1**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0-rc1) | Earlier release candidate |
+| **v1.21.0** | Planned stable release — after tester feedback, requires separate approval |
 
-Current development focuses on code-backed curve detection, shared-axis identity, safer editing and clearer uncertainty indicators. The next release is in preparation.
+v1.21.0-rc2 brings code-backed curve detection, shared-axis identity, a central write check for every edit (including the real cell width of stored axes), clearer uncertainty indicators and a local tester assistant. It is an experimental pre-release for testing, offered in the app only through the opt-in test channel — feedback is welcome.
 
-| Development benchmark | rc1 | Quality phase 5 |
+| Development benchmark | rc1 | rc2 |
 |:---|---:|---:|
 | Exact 2D map matches | 32,058 | **35,276** |
 | Exact 1D matches | 102,973 | **125,837** |
 | Map mix-ups | 5,316 | **4,117** |
 
-<sub>Results on 58 development images, not independent validation. The experimental branch is not part of the stable release. QP5 reported 1,434 passing tests and 22 skipped tests.</sub>
+<sub>Results on 58 development images from one data provider, not independent validation. rc2 is an experimental pre-release, not the stable release. rc2: 1,553 tests passed, 22 skipped.</sub>
 
-[**Development report**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/103edbfa273fdd5082d4106f8b518859deb36236/docs/ENTWICKLUNG_NEXTGEN.md) · [**Roadmap**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/main/ROADMAP.md) · [**Feedback**](https://github.com/PCTestAdmin/ECU-Studio-AI/issues)
+[**Development report**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/v1.21.0-rc2/docs/ENTWICKLUNG_NEXTGEN.md) · [**Release notes rc2**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/v1.21.0-rc2/docs/RELEASE_NOTES_1.21.0-rc2.md) · [**Roadmap**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/main/ROADMAP.md) · [**Feedback**](https://github.com/PCTestAdmin/ECU-Studio-AI/issues)
 
 ---
 
