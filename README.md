@@ -13,7 +13,7 @@
 I build practical software for complex technical problems, with a focus on binary analysis, desktop applications and reproducible testing.  
 My main project is **ECU Studio AI**, a free and open-source ECU and TCU calibration workbench.
 
-[**🚀 Featured: ECU Studio AI**](https://github.com/PCTestAdmin/ECU-Studio-AI) · [**⬇ Stable release**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/latest) · [**🧪 Pre-release**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0-rc2) · [**📁 Repositories**](https://github.com/PCTestAdmin?tab=repositories)
+[**🚀 Featured: ECU Studio AI**](https://github.com/PCTestAdmin/ECU-Studio-AI) · [**⬇ Stable release**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/latest) · [**📄 Release notes v1.21.0**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/v1.21.0/docs/RELEASE_NOTES_1.21.0.md) · [**📁 Repositories**](https://github.com/PCTestAdmin?tab=repositories)
 
 </div>
 
@@ -50,12 +50,12 @@ My main project is **ECU Studio AI**, a free and open-source ECU and TCU calibra
 
 | Release track | Status |
 |:---|:---|
-| [**v1.20.1**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.20.1) | Published stable release |
-| [**v1.21.0-rc2**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0-rc2) | Published experimental pre-release (current release candidate, not “Latest”) |
-| [**v1.21.0-rc1**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0-rc1) | Earlier release candidate |
-| **v1.21.0** | Planned stable release — after tester feedback, requires separate approval |
+| [**v1.21.0**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0) | **Current stable release** (“Latest”), published 3 December 2026 |
+| [**v1.20.1**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.20.1) | Previous stable release |
+| [**v1.21.0-rc2**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0-rc2) | Experimental pre-release, superseded by v1.21.0 |
+| [**v1.21.0-rc1**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0-rc1) | Earlier release candidate, superseded by v1.21.0 |
 
-v1.21.0-rc2 brings code-backed curve detection, shared-axis identity, a central write check for every edit (including the real cell width of stored axes), clearer uncertainty indicators and a local tester assistant. It is an experimental pre-release for testing, offered in the app only through the opt-in test channel — feedback is welcome.
+v1.21.0 is the first stable release of the 1.21 line: code-backed curve detection, shared-axis identity, a central write check for every edit (including the real cell width of stored axes), clearer uncertainty indicators, a local tester assistant and a rebuilt support matrix (German/English). Experimental function hypotheses are off by default; findings based on TriCore program code are labelled as experimental. Installations of v1.20.1 and v1.21.0-rc2 are offered the update in the app. Feedback is welcome.
 
 | Development benchmark | rc1 | rc2 |
 |:---|---:|---:|
@@ -63,9 +63,9 @@ v1.21.0-rc2 brings code-backed curve detection, shared-axis identity, a central 
 | Exact 1D matches | 102,973 | **125,837** |
 | Map mix-ups | 5,316 | **4,117** |
 
-<sub>Results on 58 development images from one data provider, not independent validation. rc2 is an experimental pre-release, not the stable release. rc2: 1,553 tests passed, 22 skipped.</sub>
+<sub>Results on 58 development images from one data provider, not independent validation. v1.21.0 keeps the recognition results of rc2 (holdout benchmark identical). v1.21.0: 1,645 tests passed, 22 skipped; installer and update checks on Windows Server 2022 and 2025.</sub>
 
-[**Development report**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/v1.21.0-rc2/docs/ENTWICKLUNG_NEXTGEN.md) · [**Release notes rc2**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/v1.21.0-rc2/docs/RELEASE_NOTES_1.21.0-rc2.md) · [**Roadmap**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/main/ROADMAP.md) · [**Feedback**](https://github.com/PCTestAdmin/ECU-Studio-AI/issues)
+[**Development report**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/v1.21.0/docs/ENTWICKLUNG_NEXTGEN.md) · [**Release notes v1.21.0**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/v1.21.0/docs/RELEASE_NOTES_1.21.0.md) · [**Roadmap**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/main/ROADMAP.md) · [**Feedback**](https://github.com/PCTestAdmin/ECU-Studio-AI/issues)
 
 ---
 
