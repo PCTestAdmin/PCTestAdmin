@@ -1,29 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="242" viewBox="0 0 1100 242" role="img" aria-labelledby="title">
-<title id="title">Public project snapshot: two featured projects, eleven stars on ECU Studio AI, continuous integration, GPL and MIT open-source licenses</title>
-<defs>
- <linearGradient id="background" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1117"/><stop offset="1" stop-color="#121D30"/></linearGradient>
- <linearGradient id="border" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#58A6FF"/><stop offset="1" stop-color="#B392FF"/></linearGradient>
-</defs>
-<rect width="1100" height="242" rx="18" fill="url(#background)" stroke="#27364E"/>
-<text x="34" y="41" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="2.5" font-weight="700" fill="#92AFCF">PUBLIC PROJECT SNAPSHOT</text>
-<text x="1066" y="41" text-anchor="end" font-family="Segoe UI, Arial, sans-serif" font-size="15" fill="#7D91AC">25 NOV 2026</text>
-<path d="M 34 57 H 1066" stroke="#28364C" stroke-width="1"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">ECU Studio AI v1.21.0 engineering results</title><desc id="desc">Development: 35,276 exact 2D matches of 52,508, recall 67.2 percent. Historical regression: 56,688 of 91,370, recall 62.0 percent. Release: 1,645 tests passed. No independent validation.</desc>
+<defs><linearGradient id="b" x2="1" y2="1"><stop stop-color="#0B111D"/><stop offset="1" stop-color="#14213A"/></linearGradient><linearGradient id="a"><stop stop-color="#38D3F9"/><stop offset="1" stop-color="#6488FF"/></linearGradient></defs>
+<rect width="1199" height="259" x=".5" y=".5" rx="18" fill="url(#b)" stroke="#30455F"/><g font-family="Consolas, Menlo, monospace" font-size="15" letter-spacing="1.5" fill="#92AFCF"><text x="34" y="37">BENCHMARK / RELEASE 1.21.0</text><text x="1165" y="37" text-anchor="end">MEASURED, NOT PROMISED</text></g><path d="M34 55H1166 M418 76V216 M818 76V216" stroke="#30455F"/>
 <g font-family="Segoe UI, Arial, sans-serif">
-  <text x="39" y="135" font-size="52" font-weight="700" fill="#E6F0FF">02</text>
-  <text x="39" y="170" font-size="16" fill="#92AFCF">PUBLIC PROJECTS</text>
-  <text x="39" y="196" font-size="13" fill="#5F7897">ECU Studio AI · TV Blocklist</text>
-  <path d="M 278 77 V 206" stroke="#27364E"/>
-  <text x="314" y="135" font-size="52" font-weight="700" fill="#E6F0FF">11</text>
-  <text x="314" y="170" font-size="16" fill="#92AFCF">ECU STUDIO AI STARS</text>
-  <text x="314" y="196" font-size="13" fill="#5F7897">At snapshot time</text>
-  <path d="M 549 77 V 206" stroke="#27364E"/>
-  <text x="585" y="135" font-size="43" font-weight="700" fill="#58A6FF">CI</text>
-  <text x="585" y="170" font-size="16" fill="#92AFCF">AUTOMATED TESTING</text>
-  <text x="585" y="196" font-size="13" fill="#5F7897">GitHub Actions</text>
-  <path d="M 816 77 V 206" stroke="#27364E"/>
-  <text x="850" y="135" font-size="37" font-weight="700" fill="#B392FF">GPL / MIT</text>
-  <text x="850" y="170" font-size="16" fill="#92AFCF">OPEN SOURCE</text>
-  <text x="850" y="196" font-size="13" fill="#5F7897">Public repositories</text>
-</g>
-<path d="M 34 224 H 1066" stroke="url(#border)" stroke-width="3" stroke-linecap="round"/>
-</svg>
+<text x="34" y="112" font-size="49" font-weight="700" fill="#F0F6FF">35,276</text><text x="34" y="142" font-size="19" fill="#DBE8FA">Exact 2D matches</text><text x="34" y="165" font-size="15" fill="#9CB1CC">Development · 58 images</text><rect x="34" y="185" width="320" height="6" rx="3" fill="#293A53"/><rect x="34" y="185" width="215.04" height="6" rx="3" fill="url(#a)"/><text x="34" y="213" font-size="15" fill="#6FDFFF">67.2% recall</text><text x="450" y="112" font-size="49" font-weight="700" fill="#F0F6FF">56,688</text><text x="450" y="142" font-size="19" fill="#DBE8FA">Exact 2D matches</text><text x="450" y="165" font-size="15" fill="#9CB1CC">Historical regression · 105 images</text><rect x="450" y="185" width="320" height="6" rx="3" fill="#293A53"/><rect x="450" y="185" width="198.4" height="6" rx="3" fill="url(#a)"/><text x="450" y="213" font-size="15" fill="#6FDFFF">62.0% recall</text>
+<text x="850" y="112" font-size="49" font-weight="700" fill="#78E6C5">1,645</text><text x="850" y="142" font-size="19" fill="#DBE8FA">Tests passed</text><text x="850" y="165" font-size="15" fill="#9CB1CC">Published stable release</text><text x="850" y="202" font-size="15" fill="#9CB1CC">22 skipped · Windows QA</text><text x="34" y="244" font-size="13" fill="#9CB1CC">Internal results from one reference provider. Not independently validated. Exact matches refer to geometry.</text></g></svg>
