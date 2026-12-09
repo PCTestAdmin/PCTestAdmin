@@ -2,109 +2,133 @@
 
 <img src="./assets/hero.svg" alt="PCTestAdmin — Software Engineering, Open Source and Developer Tools" width="100%" />
 
-<br />
+### Building software that makes complex things clear.
 
-<a href="https://github.com/PCTestAdmin/ECU-Studio-AI">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=760&height=48&lines=Building+software+that+makes+complex+things+clear;Engineering+tools+with+care+and+precision;Open+source+%E2%80%A2+Real+projects+%E2%80%A2+Continuous+improvement" alt="Animated developer introduction" />
-</a>
+Software development · Binary analysis · Automotive engineering tools · Open source
 
-**Software developer** · **Open-source projects** · **Automotive &amp; developer tools**
+I build practical desktop applications and developer tools with a focus on evidence-based analysis, reliable software and reproducible testing.
 
-I build practical software for complex technical problems, with a focus on binary analysis, desktop applications and reproducible testing.  
-My main project is **ECU Studio AI**, a free and open-source ECU and TCU calibration workbench.
-
-[**🚀 Featured: ECU Studio AI**](https://github.com/PCTestAdmin/ECU-Studio-AI) · [**⬇ Stable release**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/latest) · [**📄 Release notes v1.21.0**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/v1.21.0/docs/RELEASE_NOTES_1.21.0.md) · [**📁 Repositories**](https://github.com/PCTestAdmin?tab=repositories)
+[**Explore my projects**](https://github.com/PCTestAdmin?tab=repositories) &nbsp;·&nbsp; [**ECU Studio AI**](https://github.com/PCTestAdmin/ECU-Studio-AI) &nbsp;·&nbsp; [**Latest stable release**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/latest)
 
 </div>
 
 ---
 
-## 🚀 Featured project · ECU Studio AI
+## Featured project · ECU Studio AI
 
 <div align="center">
+
 <a href="https://github.com/PCTestAdmin/ECU-Studio-AI">
-  <img src="https://raw.githubusercontent.com/PCTestAdmin/ECU-Studio-AI/main/docs/images/social-preview.png" alt="ECU Studio AI — open-source calibration workbench" width="90%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PCTestAdmin/ECU-Studio-AI/ef6f425c01eea3553a60d8fa5cb18969a4839126/docs/brand/hero-en-dark.png">
+    <img src="https://raw.githubusercontent.com/PCTestAdmin/ECU-Studio-AI/ef6f425c01eea3553a60d8fa5cb18969a4839126/docs/brand/hero-en-light.png" alt="ECU Studio AI — Intelligent ECU Calibration. Engineered for Precision." width="100%">
+  </picture>
 </a>
+
+**Open-source, AI-assisted ECU calibration workbench**
+
+<sub>Windows 10 / 11 · English &amp; German · GPL-3.0-only · Offline-first</sub>
+
+**[Get ECU Studio AI ›](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/latest)** &nbsp;&nbsp; [Explore the project ›](https://github.com/PCTestAdmin/ECU-Studio-AI) &nbsp;&nbsp; [Deutsch ›](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/main/README.de.md)
+
+<br>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PCTestAdmin/ECU-Studio-AI/ef6f425c01eea3553a60d8fa5cb18969a4839126/docs/brand/screens/en-dark-workspace.png">
+  <img src="https://raw.githubusercontent.com/PCTestAdmin/ECU-Studio-AI/ef6f425c01eea3553a60d8fa5cb18969a4839126/docs/brand/screens/en-light-workspace.png" alt="ECU Studio AI 1.21.0 workspace showing a detected calibration map as a heatmap" width="100%">
+</picture>
+
+<sub>Actual v1.21.0 software, shown with synthetic demonstration data.</sub>
+
 </div>
 
-**ECU Studio AI** is an open-source calibration workbench for engine and transmission control-unit files, built to make advanced firmware analysis more accessible, transparent and reproducible.
+### From firmware to a reviewable calibration
 
-- 🔎 **Map discovery** — find potential calibration maps through code references, structural evidence and data patterns.
-- 🗺️ **Explore & edit** — tables, axes, 2D/3D views, hexadecimal data and definition imports.
-- 🔄 **Compare software versions** — inspect changes and review map-transfer suggestions.
-- 🛡️ **Checksums & integrity** — inspect supported checksum structures, review corrections and keep original files unchanged.
-- 🧪 **Evidence first** — experimental features and incomplete validation are clearly labelled.
-
-<div align="center">
-
-[**CI & tests**](https://github.com/PCTestAdmin/ECU-Studio-AI/actions) · [**Project stars**](https://github.com/PCTestAdmin/ECU-Studio-AI/stargazers) · [**License**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/main/LICENSE) · [**Windows downloads**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/latest)
-
-[**Explore the project →**](https://github.com/PCTestAdmin/ECU-Studio-AI) &nbsp; · &nbsp; [**Download latest release →**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/latest)
-
-</div>
-
-> **Engineering note:** Recognition evidence is not a guarantee of correctness. Checksum coverage is ECU-dependent, and the workbench does not certify a file as flash-ready.
-
-
-### 🔬 Current releases
-
-| Release track | Status |
+| Capability | What it offers |
 |:---|:---|
-| [**v1.21.0**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0) | **Current stable release** (“Latest”), published 3 December 2026 |
-| [**v1.20.1**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.20.1) | Previous stable release |
-| [**v1.21.0-rc2**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0-rc2) | Experimental pre-release, superseded by v1.21.0 |
-| [**v1.21.0-rc1**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/tag/v1.21.0-rc1) | Earlier release candidate, superseded by v1.21.0 |
+| **Intelligent map discovery** | Locate map, curve and axis candidates using code references, record structures and data patterns. |
+| **Local AI** | Two local learning models assist candidate ranking; technical evidence and user review remain in control. |
+| **Calibration workspace** | Tables, heatmaps, 2D and 3D views, a hex editor and XDF, A2L/DAMOS and other definition imports. |
+| **Firmware comparison & transfer** | Compare ORI/MOD files and software versions, and preview changes between compatible, reviewed maps with Smart Map Transfer. |
+| **Integrity & traceability** | Guarded edits, unchanged original firmware, checksum verification for supported algorithms, undo and recovery. |
 
-v1.21.0 is the first stable release of the 1.21 line: code-backed curve detection, shared-axis identity, a central write check for every edit (including the real cell width of stored axes), clearer uncertainty indicators, a local tester assistant and a rebuilt support matrix (German/English). Experimental function hypotheses are off by default; findings based on TriCore program code are labelled as experimental. Installations of v1.20.1 and v1.21.0-rc2 are offered the update in the app. Feedback is welcome.
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PCTestAdmin/ECU-Studio-AI/ef6f425c01eea3553a60d8fa5cb18969a4839126/docs/brand/screens/en-dark-3d.png">
+  <img src="https://raw.githubusercontent.com/PCTestAdmin/ECU-Studio-AI/ef6f425c01eea3553a60d8fa5cb18969a4839126/docs/brand/screens/en-light-3d.png" alt="Three-dimensional calibration map visualization" width="100%">
+</picture>
+<br><b>3D calibration analysis</b>
+</td>
+<td width="50%" valign="top" align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PCTestAdmin/ECU-Studio-AI/ef6f425c01eea3553a60d8fa5cb18969a4839126/docs/brand/screens/en-dark-transfer.png">
+  <img src="https://raw.githubusercontent.com/PCTestAdmin/ECU-Studio-AI/ef6f425c01eea3553a60d8fa5cb18969a4839126/docs/brand/screens/en-light-transfer.png" alt="Smart Map Transfer cell-by-cell preview" width="100%">
+</picture>
+<br><b>Smart Map Transfer</b>
+</td>
+</tr>
+</table>
 
-| Development benchmark | rc1 | rc2 |
+### Latest stable · v1.21.0
+
+**Released 3 December 2026** · Windows installer and portable ZIP · No separate Python installation required.
+
+The 1.21 release introduces expanded code-backed recognition, shared-axis tracking, guarded editing, improved recovery and a revised ECU support matrix. Experimental function hypotheses are off by default; findings based on the new TriCore code evidence are explicitly labelled.
+
+[**Download for Windows**](https://github.com/PCTestAdmin/ECU-Studio-AI/releases/latest) · [Release notes](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/v1.21.0/docs/RELEASE_NOTES_1.21.0.md) · [Supported ECUs](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/v1.21.0/docs/ECU_SUPPORT_MATRIX.md)
+
+### Engineering results
+
+| v1.21.0 recognition benchmark | Development data | Historical regression data |
 |:---|---:|---:|
-| Exact 2D map matches | 32,058 | **35,276** |
-| Exact 1D matches | 102,973 | **125,837** |
-| Map mix-ups | 5,316 | **4,117** |
+| Firmware images | 58 | 105 |
+| Verifiable 2D maps | 52,508 | 91,370 |
+| Exact 2D matches | **35,276** | **56,688** |
+| Recall | 67.2% | 62.0% |
+| Correct data type among exact matches | 96.2% | 93.1% |
 
-<sub>Results on 58 development images from one data provider, not independent validation. v1.21.0 keeps the recognition results of rc2 (holdout benchmark identical). v1.21.0: 1,645 tests passed, 22 skipped; installer and update checks on Windows Server 2022 and 2025.</sub>
+**Release quality:** 1,645 tests passed (22 skipped); installer and update QA on Windows Server 2022 and 2025.
 
-[**Development report**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/v1.21.0/docs/ENTWICKLUNG_NEXTGEN.md) · [**Release notes v1.21.0**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/v1.21.0/docs/RELEASE_NOTES_1.21.0.md) · [**Roadmap**](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/main/ROADMAP.md) · [**Feedback**](https://github.com/PCTestAdmin/ECU-Studio-AI/issues)
+<sub>Recognition results are unchanged from rc2 on the measured datasets. The data are from one provider; the historical holdout is used for regression checks only, not independent validation. Exact matches refer to geometry, not necessarily a correct physical interpretation. Results vary by ECU family and image type.</sub>
+
+[Benchmark methodology &amp; results](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/main/docs/STABLE_1.21.0.md#41-ergebnisse-der-erkennungsprüfung-benchmarks) · [Model card](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/main/docs/MODELLKARTE.md) · [CI](https://github.com/PCTestAdmin/ECU-Studio-AI/actions)
+
+> **Engineering principle:** Evidence is not a guarantee of correctness. AI suggestions do not authorize writes, and the workbench does not certify modified firmware as ready to flash.
 
 ---
 
-## 🛠️ Technologies & tools
+## Engineering focus
 
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=for-the-badge&logo=qt&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-
-</div>
-
-## 📊 GitHub at a glance
-
-<div align="center">
-
-<img width="100%" alt="Public project statistics as of 25 November 2026" src="https://raw.githubusercontent.com/PCTestAdmin/PCTestAdmin/a3a6b3ed11625ec8f3df8a74ac5b9939204c900b/assets/project-snapshot.svg" />
-
-<sub>Snapshot taken on 25 November 2026. For live activity, see the contribution graph and pinned projects below.</sub>
-
-</div>
-
-## 📁 More from my workbench
-
-| Project | What it does |
+| Area | Technologies & practices |
 |:---|:---|
-| [**📺 TV Blocklist**](https://github.com/PCTestAdmin/tv-blocklist) | A focused DNS blocklist for smart TVs, aiming to reduce ads and tracking while keeping essential services working. |
-| **What's next?** | More software projects, experiments and useful tools are on the way. |
+| Desktop applications | Python, C++, C#, Qt / PySide6 |
+| Data & analysis | NumPy, machine learning, binary formats, firmware analysis |
+| Software quality | Automated regression tests, CI, Windows installer and update testing |
+| Open-source development | Git, GitHub Actions, transparent benchmarks, technical documentation |
+
+## More from my workbench
+
+| Project | Description |
+|:---|:---|
+| [**ECU Studio AI**](https://github.com/PCTestAdmin/ECU-Studio-AI) | AI-assisted ECU calibration and firmware analysis for Windows. |
+| [**TV Blocklist**](https://github.com/PCTestAdmin/tv-blocklist) | Focused DNS blocklist for smart TVs, aiming to reduce advertising and tracking while preserving essential services. |
+
+[Browse all public repositories →](https://github.com/PCTestAdmin?tab=repositories)
+
+## What's next
+
+Continuing to improve ECU Studio AI's local recognition, data-type analysis, performance and calibration workflows. Development priorities and validation status are documented in the [project roadmap](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/main/ROADMAP.md).
+
+[Contribute](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/main/CONTRIBUTING.md) · [Report an issue](https://github.com/PCTestAdmin/ECU-Studio-AI/issues) · [Security reporting](https://github.com/PCTestAdmin/ECU-Studio-AI/blob/main/SECURITY.md)
 
 ---
 
 <div align="center">
 
-### ✨ Build carefully. Test honestly. Keep improving.
+### Build carefully. Test honestly. Keep improving.
 
-<sub>Thanks for visiting — feel free to explore the projects, open an issue or contribute.</sub>
+<sub>Thanks for visiting. Feel free to explore, contribute or share feedback.</sub>
 
 </div>
